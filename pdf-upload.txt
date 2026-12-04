@@ -1,0 +1,5 @@
+PDF Upload Feature
+
+1. Users can upload PDF documents.
+2. The application accepts PDF files.
+3. Uploaded documents are ready for processing.
